@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReWARD · AAAI 2027</title>
+<meta name="description" content="ReWARD: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning (AAAI 2027). Project page coming soon.">
+<meta property="og:title" content="ReWARD (AAAI 2027)">
+<meta property="og:description" content="Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning. Project page coming soon.">
+<meta property="og:image" content="https://inchang.dev/reward/teaser.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbfaf7; --surface: #ffffff; --text: #1d1f23; --muted: #5d6169;
+    --line: #e4e1da; --accent: #c2410c; --accent-soft: #fdeee4; --accent-ink: #9a3412;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121315; --surface: #1a1c1f; --text: #ecebe8; --muted: #a4a7ad;
+      --line: #2e3136; --accent: #fb923c; --accent-soft: #2c1d13; --accent-ink: #fdba74;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent-ink); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  img { max-width: 100%; height: auto; display: block; }
+  main { max-width: 960px; margin: 0 auto; padding: 64px 16px 48px; text-align: center; }
+  .venue {
+    display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+    color: var(--accent-ink); background: var(--accent-soft); padding: 5px 12px; border-radius: 999px; margin-bottom: 22px;
+  }
+  h1 {
+    font-family: "Source Serif 4", Georgia, serif; font-weight: 700;
+    font-size: clamp(26px, 4.4vw, 42px); line-height: 1.18; letter-spacing: -.02em; margin: 0 auto 18px; max-width: 860px;
+  }
+  h1 span { color: var(--accent); }
+  .authors { font-size: 17px; margin: 0 0 6px; }
+  .authors a { color: var(--text); font-weight: 500; }
+  .authors sup, .affils sup { color: var(--muted); }
+  .sep { color: var(--line); margin: 0 6px; }
+  .affils { color: var(--muted); font-size: 15px; margin: 0; }
+  .affils span { margin: 0 10px; white-space: nowrap; }
+  .corr { color: var(--muted); font-size: 13px; margin: 4px 0 0; }
+  .notice {
+    display: inline-flex; align-items: center; gap: 10px; margin: 32px 0 0;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+    padding: 12px 18px; font-size: 15px; color: var(--muted); text-align: left;
+  }
+  .notice b { color: var(--text); }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex: none; animation: pulse 1.8s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: .35; } }
+  @media (prefers-reduced-motion: reduce) { .dot { animation: none; } }
+  figure { margin: 40px 0 0; }
+  .fig { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+  .fig img { margin: 0 auto; max-height: 480px; width: auto; }
+  figcaption { color: var(--muted); font-size: 14.5px; margin: 14px auto 0; max-width: 820px; }
+  figcaption b { color: var(--text); }
+  footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13.5px; text-align: center; padding: 24px 16px 36px; }
+  @media (max-width: 560px) {
+    main { padding-top: 40px; }
+    .affils span { display: block; margin: 0; }
+    .fig { padding: 10px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="venue">AAAI 2027</div>
+  <h1><span>ReWARD</span>: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning</h1>
+
+  <p class="authors">
+    <a href="https://inchang.dev/">In-Chang Baek</a><sup>1</sup><span class="sep">·</span>
+    <a href="https://openreview.net/profile?id=~Geumhwan_Hwang1">Geumhwan Hwang</a><sup>1</sup><span class="sep">·</span>
+    <a href="https://openreview.net/profile?id=~Zehua_Jiang1">Zehua Jiang</a><sup>2</sup><span class="sep">·</span>
+    <a href="https://openreview.net/profile?id=~Julian_Togelius1">Julian Togelius</a><sup>2</sup><span class="sep">·</span>
+    <a href="https://openreview.net/profile?id=~KyungJoong_Kim1">KyungJoong Kim</a><sup>1,*</sup>
+  </p>
+  <p class="affils">
+    <span><sup>1</sup>Gwangju Institute of Science and Technology</span>
+    <span><sup>2</sup>New York University</span>
+  </p>
+  <p class="corr"><sup>*</sup>Corresponding author</p>
+
+  <div class="notice"><span class="dot" aria-hidden="true"></span><span><b>Project page coming soon.</b> The paper, code, and full results will be posted here shortly.</span></div>
+
+  <figure>
+    <div class="fig"><img src="teaser.webp" alt="ReWARD overview: a domain-shared latent space learned from labeled source domains transfers reward knowledge to sparsely labeled target domains, where a reward model predicts rewards used to train the RL generator." width="2134" height="1342"></div>
+    <figcaption><b>ReWARD overview.</b> A shared latent space learned from multiple game domains enables reward inference for unlabeled domains, thereby improving reinforcement learning generalization to text inputs of unlabeled domains.</figcaption>
+  </figure>
+</main>
+<footer>© 2027 The authors · <a href="https://inchang.dev/">inchang.dev</a></footer>
+</body>
+</html>
